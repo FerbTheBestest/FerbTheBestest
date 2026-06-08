@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**FerbTheBestest/FerbTheBestest** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 About Me
+I'm a developer / engineer who likes building things that solve real problems.
+🚀 What I'm Working On
+Currently building an AI / automation project — exploring how intelligent tooling can make everyday workflows faster and smarter.
+🛠️ Tools & Tech
 
-Here are some ideas to get you started:
+⚛️ React / Next.js
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📬 Reach Me
+
+📸 Instagram: InkedMKL
+🐦 X: @ApeOS_io
