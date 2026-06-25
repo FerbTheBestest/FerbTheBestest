@@ -1,0 +1,43 @@
+# Max Blade — YouTube video catalog (reconstructed via WebSearch)
+# NOTE: yt-dlp enumeration FAILED — www.youtube.com is blocked by this environment's
+# egress policy (gateway returns 403 to CONNECT www.youtube.com:443). This catalog was
+# reconstructed from search-engine index results only, so it is PARTIAL (not every
+# Day-N episode is indexed) and view counts / exact upload dates are unavailable.
+# Format: VIDEO_ID | series/day | metric in title | title
+#
+# Channel: Max Blade — https://www.youtube.com/@MaxBladeTv  (channel id UChcJv_JCjQHXcgjlHpxDIcA)
+# The 2nd handle in the brief (@Maxx-Blade) did NOT resolve to a distinct channel in search;
+# every result maps to @MaxBladeTv / UChcJv_JCjQHXcgjlHpxDIcA.
+
+# ---- "Vibe Coding Until I Buy My Family a House" daily series ----
+# Title metric reads "ARR" in early episodes, then switches to cumulative "Earned" ~Day 45.
+oWlz7hXSvRE | Day 9  | $30,024 ARR  | Day 9 – Vibe Coding Until I Buy My Family a House ( $30,024 ARR )
+uWcnJ39FNrI | Day 10 | $30,444 ARR  | Day 10 – Vibe Coding Until I Buy My Family a House ( $30,444 ARR )
+kV5eXIXhMHQ | Day 12 | $30,276 ARR  | Day 12 – Vibe Coding Until I Buy My Family a House ( $30,276 ARR )
+gL0dzeF4xZY | Day 13 | $30,276 ARR  | Day 13 – Vibe Coding Until I Buy My Family a House ( $30,276 ARR )
+keo0g_AIe3I | Day 14 | $29,712 ARR  | Day 14 – Vibe Coding Until I Buy My Family a House ( $29,712 ARR )
+UvXbQw365r0 | Day 15 | $29,811 ARR  | Day 15 – Vibe Coding Until I Buy My Family a House ( $29,811 ARR )
+sqHei0bl1Ng | Day 16 | $28,800 ARR  | Day 16 – Vibe Coding Until I Buy My Family a House ( $28,800 ARR )
+BSe-OvDjr3g | Day 17 | $28,896 ARR  | Day 17 – Vibe Coding Until I Buy My Family a House ( $28,896 ARR )
+4tXlEqQbEZo | Day 18 | $28,668 ARR  | Day 18 – GIVEAWAY + Vibe Coding Until I Buy My Family a House ( $28,668 ARR )
+KWTUMLvj3ts | Day 22 | $27,576 ARR  | Day 22 – Vibe Coding Until I Buy My Family a House ( $27,576 ARR )
+tFh5BuwN2ok | Day 24 | $24,048 ARR  | Day 24 – Vibe Coding Until I Buy My Family a House ( $24,048 ARR )
+Vgm0YCo1rd8 | Day 34 | $21,672 ARR  | Day 34 – Vibe Coding Until I Buy My Family a House ( $21,672 ARR )
+bKVWcS8RsCU | Day 35 | $21,672 ARR  | Day 35 – Vibe Coding Until I Buy My Family a House ( $21,672 ARR )
+Ea-CQ1PWxA8 | Day 39 | $21,636 ARR  | Day 39 – Vibe Coding Until I Buy My Family a House ( $21,636 ARR )
+igKjMaUHaUU | Day 41 | $20,154 ARR  | DAY 41 - Vibe coding until I buy my family a house ( $20,154 ARR )
+e-uQEe_HRWo | Day 42 | $20,154 ARR  | DAY 42 - Vibe coding until I buy my family a house ( $20,154 ARR )
+MzNA0EMUva0 | Day 45 | Earned $9,319  | Day 45 - Vibe coding until I buy my family a house ( Earned : $9,319 )
+iSy9MB15csw | Day 46 | Earned $9,826  | Day 46 - Vibe coding until I buy my family a house ( Earned : $9,826 )
+XmvJUs-FdK0 | Day 47 | Earned $13,075 | Day 47 - Vibe coding until I buy my family a house ( Earned : $13,075 )
+HSJuooZ_z5g | Day 48 | Earned $19,348 | Day 48 - Vibe coding until I buy my family a house ( Earned : $19,348 )
+O57Y3lg0rCc | Day 49 | Earned $20,686 | Day 49 - Vibe coding until I buy my family a house ( Earned : $20,686 )
+
+# ---- Other videos ----
+LOh1amUeNbM | standalone | 2024-07-24 | Every Developer Needs This in Their Setup | DeskHub Unboxing and Review | GitHub Contribution Graph
+
+# ---- GAPS ----
+# Not surfaced by search: Days 1-8, 11, 17, 19-23, 25-33, 36-38, 40, 43-44, 50+ (if any),
+# any CNVS-specific launch/demo videos, and all short-form content.
+# Unavailable for ALL videos: view counts, durations, exact upload dates, and FULL TRANSCRIPTS
+# (captions could not be pulled — YouTube is egress-blocked; see access-gaps section of report).
